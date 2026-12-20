@@ -66,6 +66,24 @@
 
 ---
 
+## 🧩 Підтримувані типи модів
+
+| Тип | Типові файли | Примітки |
+| :--- | :--- | :--- |
+| **`~mods`** | `.pak` + `.ucas` + `.utoc` | IoStore-моди із заміною ресурсів (костюми, зачіски, текстури). Парні файли групуються автоматично. |
+| **`LogicMods`** | `.pak` (+ `.ucas` / `.utoc`) | Blueprint-моди, які завантажує UE4SS. |
+| **`CNS`** | `.json`-пресети костюмів | Костюми для Custom Nanosuit System від DekitaRPG. |
+| **`UE4SS Lua / C++`** | `Scripts/main.lua`, `.dll` | Скриптові та нативні моди для RE-UE4SS. |
+
+## 🖥️ Системні вимоги
+
+- Windows 10 / 11 (x64)
+- **Stellar Blade** (версія Steam)
+- За бажанням: безкоштовний або Premium-акаунт **Nexus Mods** для завантаження з програми
+- За бажанням: **RE-UE4SS** для `LogicMods` та Lua / C++ модів (встановлюється з програми)
+
+---
+
 ## ⬇️ Завантаження та встановлення
 
 1. Перейдіть на сторінку [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest).

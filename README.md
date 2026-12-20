@@ -66,6 +66,24 @@ You can browse all **Stellar Blade** mods right inside the **Nexus Mods** tab an
 
 ---
 
+## 🧩 Supported Mod Types
+
+| Type | Typical files | Notes |
+| :--- | :--- | :--- |
+| **`~mods`** | `.pak` + `.ucas` + `.utoc` | IoStore replacer mods (outfits, hair, textures). Companions are grouped automatically. |
+| **`LogicMods`** | `.pak` (+ `.ucas` / `.utoc`) | Blueprint mods loaded by UE4SS. |
+| **`CNS`** | Nanosuit `.json` presets | Custom Nanosuit System outfits by DekitaRPG. |
+| **`UE4SS Lua / C++`** | `Scripts/main.lua`, `.dll` | Script and native mods for RE-UE4SS. |
+
+## 🖥️ Requirements
+
+- Windows 10 / 11 (x64)
+- **Stellar Blade** (Steam version)
+- Optional: a free or Premium **Nexus Mods** account for in-app downloads
+- Optional: **RE-UE4SS** for `LogicMods` and Lua / C++ mods (can be installed from the app)
+
+---
+
 ## ⬇️ Download & Installation
 
 1. Go to the [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest) page.

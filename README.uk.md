@@ -36,19 +36,33 @@
 
 ## 📸 Скріншоти
 
-> Додайте скріншоти у `assets/screenshots/` із наведеними назвами файлів, і вони автоматично відобразяться нижче.
-
-| Головна — Bento Grid | Моди — Список / Сітка та інспектор |
+| Головна — Bento Grid | Моди — Керування та порядок завантаження |
 | :---: | :---: |
 | ![Головна](./assets/screenshots/home.png) | ![Моди](./assets/screenshots/mods.png) |
 
-| Браузер Nexus Mods | UE4SS Safe Preset та Налаштування |
-| :---: | :---: |
-| ![Nexus Mods](./assets/screenshots/nexus.png) | ![UE4SS та Налаштування](./assets/screenshots/ue4ss.png) |
-
-| Тема Material You (Pixel) |
+| Налаштування — Material You (Coral Red) і системний трей |
 | :---: |
-| ![Material You](./assets/screenshots/material-you.png) |
+| ![Налаштування та тема](./assets/screenshots/settings.png) |
+
+> *Порада: за бажанням можна також додати SFW-скріншот вкладки Nexus Mods як `assets/screenshots/nexus.png`.*
+
+---
+
+## 🔑 Як підключити Nexus Mods і качати моди прямо з менеджера
+
+Ви можете переглядати всі моди для **Stellar Blade** прямо у вкладці **Nexus Mods** і встановлювати їх одразу через менеджер за допомогою **Personal API Key**.
+
+1. Увійдіть у свій акаунт на [Nexus Mods](https://www.nexusmods.com/stellarblade) у браузері.
+2. Відкрийте сторінку налаштувань **API Keys**:
+   - Класична сторінка: [nexusmods.com/users/myaccount?tab=api](https://www.nexusmods.com/users/myaccount?tab=api) *(на неї веде кнопка **Отримати API Key** у програмі)*
+   - Нова сторінка: [next.nexusmods.com/settings/api-keys](https://next.nexusmods.com/settings/api-keys)
+3. Прогорніть до розділу **Personal API Key**, натисніть **Request an API Key** (якщо ключа ще немає) і скопіюйте його (**Copy**).
+4. У **Stellar Blade Mod Manager** відкрийте вкладку **Nexus Mods**, вставте ключ у поле **Вставте Nexus Personal API Key для завантаження...** і натисніть **Підключити**.
+5. Оберіть будь-який мод і натисніть **Встановити**, щоб вибрати потрібний файл (`MAIN`, `UPDATE`, `OPTIONAL`, `OLD_VERSION`):
+   - **Акаунт Nexus Premium:** пряме завантаження й авто-встановлення в **1 клік** прямо в менеджері з індикатором прогресу.
+   - **Безкоштовний акаунт Nexus:** кнопка **Встановити** відкриє сторінку файлу в браузері — натисніть **Slow Download**, і менеджер сам перехопить `nxm://`-посилання, скачає та встановить мод.
+
+> **Безпека:** ваш API-ключ зберігається локально у **зашифрованому вигляді** (Electron `safeStorage` / Windows DPAPI) і нікуди не передається, крім офіційного API Nexus Mods. Ніколи не публікуйте свій ключ у відкритому доступі.
 
 ---
 

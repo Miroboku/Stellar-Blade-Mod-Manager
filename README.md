@@ -38,19 +38,33 @@ Manage `~mods`, `LogicMods`, `CNS` nanosuits, and `UE4SS` (Lua / C++) mods safel
 
 ## 📸 Screenshots
 
-> Drop your screenshots into `assets/screenshots/` using the filenames below to display them automatically here.
-
-| Home — Bento Grid Dashboard | Mods — List / Grid & Inspector Drawer |
+| Home — Bento Grid Dashboard | Mods — Management & Load Order |
 | :---: | :---: |
 | ![Home Dashboard](./assets/screenshots/home.png) | ![Mods Manager](./assets/screenshots/mods.png) |
 
-| Nexus Mods Browser | UE4SS Safe Preset & Settings |
-| :---: | :---: |
-| ![Nexus Browser](./assets/screenshots/nexus.png) | ![UE4SS & Settings](./assets/screenshots/ue4ss.png) |
-
-| Material You (Pixel) Theme |
+| Settings — Material You (Coral Red) & System Tray |
 | :---: |
-| ![Material You Theme](./assets/screenshots/material-you.png) |
+| ![Settings & Theme](./assets/screenshots/settings.png) |
+
+> *Tip: A Nexus Mods tab screenshot with the **SFW** filter enabled can also be added as `assets/screenshots/nexus.png`.*
+
+---
+
+## 🔑 How to Connect Nexus Mods & Download Directly
+
+You can browse all **Stellar Blade** mods right inside the **Nexus Mods** tab and download them straight into your manager using your **Personal API Key**.
+
+1. Sign in to [Nexus Mods](https://www.nexusmods.com/stellarblade) in your browser.
+2. Open your **API Keys** settings:
+   - Classic page: [nexusmods.com/users/myaccount?tab=api](https://www.nexusmods.com/users/myaccount?tab=api) *(same link as the **Get API Key** button inside the app)*
+   - New page: [next.nexusmods.com/settings/api-keys](https://next.nexusmods.com/settings/api-keys)
+3. Scroll down to **Personal API Key** and click **Request an API Key** (if you don't have one yet), then **Copy** your key.
+4. Open **Stellar Blade Mod Manager → Nexus Mods**, paste the key into the **Paste Nexus Personal API Key to download...** field, and click **Connect**.
+5. Pick any mod and click **Install** to choose a file (`MAIN`, `UPDATE`, `OPTIONAL`, `OLD_VERSION`):
+   - **Nexus Premium account:** downloads and installs directly in **1 click** inside the manager with a live progress bar.
+   - **Free Nexus account:** clicking **Install** opens the file page in your browser — click **Slow Download** and the manager automatically catches the `nxm://` link, downloads, and installs the mod.
+
+> **Security:** Your API key is stored locally using **OS-level encryption** (Electron `safeStorage` / Windows DPAPI) and is never shared with any third-party server. Never post or share your Personal API Key publicly.
 
 ---
 

@@ -87,7 +87,7 @@ This repository distributes **only the compiled release and public documentation
 - **CNS — Custom Nanosuit System:** [DekitaRPG — Nexus Mods #1496](https://www.nexusmods.com/stellarblade/mods/1496?tab=description)
 - **Nexus Mods API:** [Nexus Mods](https://www.nexusmods.com/stellarblade) (GraphQL v2 & REST v1)
 - **Core Technologies:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`
-- **AI Assistance:** Claude (Anthropic)
+- **AI Assistance:** Claude (Anthropic) and OpenAI Codex
 
 Full third-party license notices are listed in [NOTICE.md](./NOTICE.md).
 

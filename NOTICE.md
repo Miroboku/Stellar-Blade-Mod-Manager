@@ -26,4 +26,4 @@ The compiled executable includes unmodified open-source packages under their res
 - Provided **"AS IS"** without warranty of any kind. Always keep backups of your save files before installing or removing mods.
 
 ## AI Assistance
-Claude (Anthropic) was used as an AI assistant during development.
+Claude (Anthropic) and OpenAI Codex were used as AI assistants during development.

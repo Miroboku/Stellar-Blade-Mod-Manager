@@ -95,6 +95,16 @@ You can browse all **Stellar Blade** mods right inside the **Nexus Mods** tab an
 
 ---
 
+## 🛠️ Troubleshooting
+
+- **Game crashes after installing mods?** Use **Test Without Mods** to check if a mod is the cause, then re-enable mods one by one.
+- **A mod doesn't seem to apply?** Open the **Inspector Drawer** and check the conflict breakdown: a higher-priority mod may be overriding its files.
+- **UE4SS mods crash on startup?** Apply the **Stellar Blade Safe Preset** from the UE4SS tools.
+- **Changes not taking effect?** Close the game before installing, toggling, or reordering mods. The manager detects when Steam or the game is running.
+- **Need to report a bug?** Diagnostics and error logs are available in **Settings**.
+
+---
+
 ## 🔗 Inspiration, Tools & Credits
 
 This repository distributes **only the compiled release and public documentation**. The software was built using and inspired by the following projects:

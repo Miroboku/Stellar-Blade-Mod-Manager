@@ -86,7 +86,8 @@
 - **UE4SS для Stellar Blade:** [Chrisr0/RE-UE4SS (v3.1.0-6)](https://github.com/Chrisr0/RE-UE4SS/releases/tag/3.1.0-6)
 - **CNS — Custom Nanosuit System:** [DekitaRPG — Nexus Mods #1496](https://www.nexusmods.com/stellarblade/mods/1496?tab=description)
 - **Nexus Mods API:** [Nexus Mods](https://www.nexusmods.com/stellarblade) (GraphQL v2 та REST v1)
-- **Технології:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`  `r`n- **Допомога ШІ:** Claude (Anthropic)
+- **Технології:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`
+- **Допомога ШІ:** Claude (Anthropic)
 
 Повний список сторонніх ліцензій — у [NOTICE.md](./NOTICE.md).
 

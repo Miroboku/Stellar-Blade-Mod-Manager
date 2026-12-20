@@ -15,8 +15,6 @@
   <img src="https://img.shields.io/badge/License-Proprietary%20Freeware-64748B?style=for-the-badge" alt="License" />
 </p>
 
-> **Read in Ukrainian:** [Перейти до української версії (README.uk.md) →](./README.uk.md)
-
 A sleek, modern desktop mod manager built specifically for **Stellar Blade** (Steam AppID `3489700`).  
 Manage `~mods`, `LogicMods`, `CNS` nanosuits, and `UE4SS` (Lua / C++) mods safely with automatic conflict resolution, variant selection, Nexus Mods integration, save backups, and dual UI themes.
 

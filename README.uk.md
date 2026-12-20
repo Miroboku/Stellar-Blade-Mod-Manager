@@ -69,7 +69,7 @@
 ## ⬇️ Завантаження та встановлення
 
 1. Перейдіть на сторінку [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest).
-2. Завантажте **`Stellar Blade Mod Manager 1.0.0.exe`** (портативна версія для Windows 10/11 x64 — встановлення не потрібне).
+2. Завантажте **`Stellar.Blade.Mod.Manager.1.0.0.exe`** (портативна версія для Windows 10/11 x64 — встановлення не потрібне).
 3. Запустіть файл — тека Steam із **Stellar Blade** визначиться автоматично (або оберіть її вручну у розділі **Головна / Налаштування**).
 4. За бажанням відкрийте вкладку **Nexus Mods** і вставте свій Personal API Key для завантаження (`nxm://` або 1-click Premium).
 

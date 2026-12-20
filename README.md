@@ -71,7 +71,7 @@ You can browse all **Stellar Blade** mods right inside the **Nexus Mods** tab an
 ## ⬇️ Download & Installation
 
 1. Go to the [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest) page.
-2. Download **`Stellar Blade Mod Manager 1.0.0.exe`** (Windows 10/11 x64 portable — no installation required).
+2. Download **`Stellar.Blade.Mod.Manager.1.0.0.exe`** (Windows 10/11 x64 portable — no installation required).
 3. Run the executable. Your Steam installation of **Stellar Blade** is detected automatically (or pick your folder manually in **Home / Settings**).
 4. Optional: Open **Nexus Mods** tab and paste your Personal API Key to enable downloads (`nxm://` or 1-click Premium).
 

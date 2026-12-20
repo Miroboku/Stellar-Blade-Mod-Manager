@@ -1,0 +1,18 @@
+# Block all source code and build artifacts from ever entering the public showcase repo
+src/
+electron/
+dist/
+dist-electron/
+node_modules/
+release/
+build/
+public/
+*.ts
+*.tsx
+*.mts
+*.js
+*.mjs
+*.json
+*.log
+*.exe
+*.asar

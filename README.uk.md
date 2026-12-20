@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Miroboku/SB_mod_manager/releases/latest">
+  <a href="https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest">
     <img src="https://img.shields.io/badge/Завантажити-v1.0.0%20Portable%20(.exe)-38BDF8?style=for-the-badge&logo=windows" alt="Download v1.0.0" />
   </a>
   <img src="https://img.shields.io/badge/Платформа-Windows%2010%2F11%20x64-0F172A?style=for-the-badge" alt="Platform" />
@@ -44,7 +44,7 @@
 | :---: |
 | ![Налаштування та тема](./assets/screenshots/settings.png) |
 
-> *Порада: за бажанням можна також додати SFW-скріншот вкладки Nexus Mods як `assets/screenshots/nexus.png`.*
+
 
 ---
 
@@ -68,7 +68,7 @@
 
 ## ⬇️ Завантаження та встановлення
 
-1. Перейдіть на сторінку [**Releases**](https://github.com/Miroboku/SB_mod_manager/releases/latest).
+1. Перейдіть на сторінку [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest).
 2. Завантажте **`Stellar Blade Mod Manager 1.0.0.exe`** (портативна версія для Windows 10/11 x64 — встановлення не потрібне).
 3. Запустіть файл — тека Steam із **Stellar Blade** визначиться автоматично (або оберіть її вручну у розділі **Головна / Налаштування**).
 4. За бажанням відкрийте вкладку **Nexus Mods** і вставте свій Personal API Key для завантаження (`nxm://` або 1-click Premium).

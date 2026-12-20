@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Miroboku/SB_mod_manager/releases/latest">
+  <a href="https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest">
     <img src="https://img.shields.io/badge/Download-v1.0.0%20Portable%20(.exe)-38BDF8?style=for-the-badge&logo=windows" alt="Download v1.0.0" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A?style=for-the-badge" alt="Platform" />
@@ -46,7 +46,7 @@ Manage `~mods`, `LogicMods`, `CNS` nanosuits, and `UE4SS` (Lua / C++) mods safel
 | :---: |
 | ![Settings & Theme](./assets/screenshots/settings.png) |
 
-> *Tip: A Nexus Mods tab screenshot with the **SFW** filter enabled can also be added as `assets/screenshots/nexus.png`.*
+
 
 ---
 
@@ -70,7 +70,7 @@ You can browse all **Stellar Blade** mods right inside the **Nexus Mods** tab an
 
 ## ⬇️ Download & Installation
 
-1. Go to the [**Releases**](https://github.com/Miroboku/SB_mod_manager/releases/latest) page.
+1. Go to the [**Releases**](https://github.com/Miroboku/Stellar-Blade-Mod-Manager/releases/latest) page.
 2. Download **`Stellar Blade Mod Manager 1.0.0.exe`** (Windows 10/11 x64 portable — no installation required).
 3. Run the executable. Your Steam installation of **Stellar Blade** is detected automatically (or pick your folder manually in **Home / Settings**).
 4. Optional: Open **Nexus Mods** tab and paste your Personal API Key to enable downloads (`nxm://` or 1-click Premium).

@@ -114,5 +114,5 @@
 ---
 
 <p align="center">
-  Автор: <strong>Miroboku</strong> · Допомога ШІ: Claude · <a href="./CHANGELOG.md">Історія змін</a> · <a href="./NOTICE.md">Подяки та ліцензії</a>
+  Автор: <strong>Miroboku</strong> · Допомога ШІ: Claude та OpenAI Codex · <a href="./CHANGELOG.md">Історія змін</a> · <a href="./NOTICE.md">Подяки та ліцензії</a>
 </p>

@@ -114,5 +114,5 @@ The software is provided **"AS IS"** without warranty of any kind. Always keep b
 ---
 
 <p align="center">
-  Made by <strong>Miroboku</strong> · AI assistance: Claude · <a href="./CHANGELOG.md">Changelog</a> · <a href="./NOTICE.md">Third-Party Notices</a>
+  Made by <strong>Miroboku</strong> · AI assistance: Claude and OpenAI Codex · <a href="./CHANGELOG.md">Changelog</a> · <a href="./NOTICE.md">Third-Party Notices</a>
 </p>

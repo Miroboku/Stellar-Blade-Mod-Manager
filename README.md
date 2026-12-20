@@ -88,7 +88,7 @@ This repository distributes **only the compiled release and public documentation
 - **UE4SS for Stellar Blade:** [Chrisr0/RE-UE4SS (v3.1.0-6)](https://github.com/Chrisr0/RE-UE4SS/releases/tag/3.1.0-6)
 - **CNS — Custom Nanosuit System:** [DekitaRPG — Nexus Mods #1496](https://www.nexusmods.com/stellarblade/mods/1496?tab=description)
 - **Nexus Mods API:** [Nexus Mods](https://www.nexusmods.com/stellarblade) (GraphQL v2 & REST v1)
-- **Core Technologies:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`
+- **Core Technologies:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`  `r`n- **AI Assistance:** Claude (Anthropic)
 
 Full third-party license notices are listed in [NOTICE.md](./NOTICE.md).
 
@@ -96,7 +96,7 @@ Full third-party license notices are listed in [NOTICE.md](./NOTICE.md).
 
 ## ⚖️ License & Usage Terms
 
-**© 2026 Vladyslav Hushpet — All Rights Reserved.**  
+**© 2026 Miroboku — All Rights Reserved.**  
 Distributed as **Closed-Source Freeware** for personal, non-commercial use.
 
 - ✅ **Allowed:** Download, install, and use the official binary personally for free.
@@ -115,5 +115,5 @@ The software is provided **"AS IS"** without warranty of any kind. Always keep b
 ---
 
 <p align="center">
-  Made by <strong>Vladyslav Hushpet</strong> · <a href="./CHANGELOG.md">Changelog</a> · <a href="./NOTICE.md">Third-Party Notices</a>
+  Made by <strong>Miroboku</strong> · AI assistance: Claude · <a href="./CHANGELOG.md">Changelog</a> · <a href="./NOTICE.md">Third-Party Notices</a>
 </p>

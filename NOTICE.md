@@ -1,7 +1,7 @@
 # Stellar Blade Mod Manager — Legal Notice & Third-Party Credits
 
-**Author & Copyright Holder:** Vladyslav Hushpet  
-**Copyright:** © 2026 Vladyslav Hushpet — All Rights Reserved  
+**Author & Copyright Holder:** Miroboku  
+**Copyright:** © 2026 Miroboku — All Rights Reserved  
 **Release License:** Proprietary Closed-Source Freeware (see [LICENSE](./LICENSE))
 
 ## Inspiration & Community References
@@ -24,3 +24,6 @@ The compiled executable includes unmodified open-source packages under their res
 - **Stellar Blade** is a registered trademark of **SHIFT UP Corporation** and **Sony Interactive Entertainment**.
 - This application is an independent, unofficial community mod manager and is not affiliated with, endorsed by, or supported by SHIFT UP Corporation, Sony Interactive Entertainment, Valve Corporation (Steam), or Nexus Mods.
 - Provided **"AS IS"** without warranty of any kind. Always keep backups of your save files before installing or removing mods.
+
+## AI Assistance
+Claude (Anthropic) was used as an AI assistant during development.

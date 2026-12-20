@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md"><strong>🇬🇧 Read in English</strong></a> &nbsp;|&nbsp; <strong>🇺🇦 Українська</strong>
+  <a href="./README.md">English</a> · <strong>Українська</strong>
 </p>
 
 <p align="center">

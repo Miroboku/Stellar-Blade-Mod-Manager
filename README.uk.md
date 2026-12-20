@@ -87,7 +87,7 @@
 - **CNS — Custom Nanosuit System:** [DekitaRPG — Nexus Mods #1496](https://www.nexusmods.com/stellarblade/mods/1496?tab=description)
 - **Nexus Mods API:** [Nexus Mods](https://www.nexusmods.com/stellarblade) (GraphQL v2 та REST v1)
 - **Технології:** Electron, React, TypeScript, Tailwind CSS, Lucide Icons, 7-Zip (`7zip-bin`), `node-unrar-js`
-- **Допомога ШІ:** Claude (Anthropic) та OpenAI Codex
+- **Допомога ШІ:** Claude (Anthropic) та Gemini
 
 Повний список сторонніх ліцензій — у [NOTICE.md](./NOTICE.md).
 
@@ -114,5 +114,5 @@
 ---
 
 <p align="center">
-  Автор: <strong>Miroboku</strong> · Допомога ШІ: Claude та OpenAI Codex · <a href="./CHANGELOG.md">Історія змін</a> · <a href="./NOTICE.md">Подяки та ліцензії</a>
+  Автор: <strong>Miroboku</strong> · Допомога ШІ: Claude та Gemini · <a href="./CHANGELOG.md">Історія змін</a> · <a href="./NOTICE.md">Подяки та ліцензії</a>
 </p>
